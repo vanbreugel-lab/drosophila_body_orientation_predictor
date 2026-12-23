@@ -15,13 +15,9 @@ authors:
 repository-code: >-
   https://github.com/vanbreugel-lab/drosophila_body_orientation_predictor
 license: MIT
-version: 1.0.1
-date-released: "2026-10-28"
+version: 1.0.2
+date-released: "2026-12-23"
 doi: 10.5281/zenodo.23738821  # concept DOI: all versions
-identifiers:
-  - type: doi
-    value: 10.5281/zenodo.23738822
-    description: Version 1.0.1
 references:
   - type: data
     title: Drosophila trajectory data for training an ANN to predict heading
