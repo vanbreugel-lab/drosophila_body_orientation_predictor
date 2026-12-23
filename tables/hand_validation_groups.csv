@@ -1,0 +1,4 @@
+group,trajectories in dataset,share of dataset (%),labelled trajectories,labelled frames,agreement with hand labels (%)
+agree_low_confidence,75,2.3,69,943,91.2
+agree_random,2901,87.4,76,1050,99.5
+disagree,345,10.4,140,1935,85.2
