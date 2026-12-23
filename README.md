@@ -147,7 +147,7 @@ It writes `example_inference/figures/all_trajectories.svg`.
 
 The code is archived on Zenodo. Cite the version you used; v1.0.2 is the version for the manuscript.
 
-Mangat, N., May, C., & van Breugel, F. (2026). Predicting Drosophila Body Orientation from a Translational Trajectory Using an Artificial Neural Network (v1.0.2) [Software]. Zenodo. https://doi.org/10.5281/zenodo.23738821
+Mangat, N., May, C., & van Breugel, F. (2026). Predicting Drosophila Body Orientation from a Translational Trajectory Using an Artificial Neural Network (v1.0.2) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25584355
 
 ```bibtex
 @software{mangat2026code,
@@ -156,8 +156,8 @@ Mangat, N., May, C., & van Breugel, F. (2026). Predicting Drosophila Body Orient
   year      = {2026},
   version   = {v1.0.2},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.23738821},
-  url       = {https://doi.org/10.5281/zenodo.23738821}
+  doi       = {10.5281/zenodo.25584355},
+  url       = {https://doi.org/10.5281/zenodo.25584355}
 }
 ```
 
